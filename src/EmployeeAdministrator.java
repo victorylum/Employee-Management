@@ -51,15 +51,13 @@ public class EmployeeAdministrator {
       employees.add(new Employee(employee.name, employee.gender, employee.nationality, employee.phoneNumber, employee.email, employee.id, employee.position, employee.employmentType, employee.salary));
                  System.out.println("Employee added successfully !");
 
+
         break;
              case 2:
                  System.out.println("Enter Employee ID to Update :");
-                 sc.nextLine();
                  int updateId = sc.nextInt();
                  sc.nextLine();
-
                      if(employee.id== updateId){
-                         sc.nextLine();
                          System.out.println("Enter New  FullName :");
                          employee.name= sc.nextLine();
 
@@ -94,7 +92,7 @@ public class EmployeeAdministrator {
 
 
 
-                 sc.nextLine();
+
                  break;
              case 3:
                  System.out.println("Enter Employee Id To Delete");
@@ -119,7 +117,7 @@ public class EmployeeAdministrator {
 
 
                          }
-                         sc.nextLine();
+
 
                          break;
                      case 5:
